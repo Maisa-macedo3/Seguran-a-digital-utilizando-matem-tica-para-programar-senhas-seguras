@@ -1,0 +1,329 @@
+/* style.css - roxo e elegante */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+}
+
+body {
+  background: linear-gradient(145deg, #1a0b2e 0%, #2d1b4e 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem;
+}
+
+.container {
+  max-width: 900px;
+  width: 100%;
+  background: rgba(46, 20, 78, 0.75);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 2.5rem;
+  padding: 2rem 2.5rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(180, 100, 255, 0.2);
+  border: 1px solid rgba(160, 100, 255, 0.25);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid rgba(180, 120, 255, 0.3);
+  padding-bottom: 0.8rem;
+}
+
+h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #d9b0ff;
+  text-shadow: 0 4px 12px rgba(130, 0, 255, 0.4);
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #b28bdf;
+  margin-top: 0.3rem;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.card {
+  background: rgba(60, 30, 100, 0.45);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border-radius: 1.8rem;
+  padding: 1.8rem 2rem;
+  margin-bottom: 2rem;
+  border: 1px solid rgba(190, 130, 255, 0.2);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  border-color: rgba(200, 150, 255, 0.4);
+  background: rgba(70, 35, 115, 0.5);
+}
+
+h2 {
+  color: #cfb0ff;
+  font-weight: 600;
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  border-left: 5px solid #a06eff;
+  padding-left: 1rem;
+}
+
+p, li, label, .hint, .math-desc {
+  color: #e5d0ff;
+  line-height: 1.6;
+}
+
+.theory p {
+  margin-bottom: 0.8rem;
+}
+
+.formula {
+  background: rgba(30, 10, 60, 0.6);
+  border-radius: 1.2rem;
+  padding: 1rem 1.5rem;
+  margin: 1.2rem 0;
+  border-left: 4px solid #b07cff;
+}
+
+.math {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #e8c8ff;
+  font-family: 'Courier New', monospace;
+  margin-bottom: 0.2rem;
+}
+
+.math-desc {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+strong {
+  color: #dbb8ff;
+  font-weight: 600;
+}
+
+/* Gerador */
+.input-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.input-group label {
+  font-weight: 500;
+  font-size: 1.05rem;
+}
+
+#length {
+  background: #2d1850;
+  border: 1px solid #7a4fbf;
+  color: #f0e0ff;
+  font-size: 1.2rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.8rem;
+  width: 80px;
+  text-align: center;
+  font-weight: 600;
+  outline: none;
+  transition: 0.2s;
+}
+
+#length:focus {
+  border-color: #b380ff;
+  box-shadow: 0 0 0 3px rgba(150, 80, 255, 0.3);
+}
+
+.hint {
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.8rem;
+  margin: 1.2rem 0 1.5rem 0;
+  background: rgba(40, 20, 70, 0.3);
+  padding: 0.8rem 1.2rem;
+  border-radius: 1.2rem;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.options input[type="checkbox"] {
+  accent-color: #a66cff;
+  width: 1.1rem;
+  height: 1.1rem;
+  cursor: pointer;
+}
+
+button {
+  background: #7a3fcf;
+  border: none;
+  color: white;
+  font-weight: 600;
+  padding: 0.8rem 2rem;
+  border-radius: 3rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(100, 40, 200, 0.4);
+  letter-spacing: 0.3px;
+  border: 1px solid #a06eff;
+}
+
+button:hover {
+  background: #8f55e0;
+  transform: scale(1.02);
+  box-shadow: 0 6px 20px rgba(130, 60, 255, 0.5);
+  border-color: #c29aff;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+.result {
+  margin-top: 1.8rem;
+  background: rgba(25, 10, 50, 0.5);
+  border-radius: 1.4rem;
+  padding: 1.2rem 1.5rem;
+}
+
+.password-box {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0.5rem 0 0.8rem 0;
+}
+
+#passwordOutput {
+  flex: 1;
+  background: #1d0d36;
+  border: 1px solid #6b3faf;
+  color: #f0e6ff;
+  padding: 0.7rem 1rem;
+  border-radius: 0.8rem;
+  font-size: 1.2rem;
+  font-family: 'Courier New', monospace;
+  letter-spacing: 0.5px;
+  outline: none;
+  transition: 0.2s;
+}
+
+#passwordOutput:focus {
+  border-color: #b380ff;
+  box-shadow: 0 0 0 2px rgba(150, 80, 255, 0.3);
+}
+
+#copyBtn {
+  background: #3f1f6b;
+  border: 1px solid #9060dd;
+  padding: 0.5rem 1rem;
+  border-radius: 0.8rem;
+  font-size: 1.3rem;
+  box-shadow: none;
+  transition: 0.2s;
+  line-height: 1;
+}
+
+#copyBtn:hover {
+  background: #5f31a0;
+  transform: scale(1.05);
+}
+
+.entropy-box {
+  margin-top: 0.6rem;
+  font-size: 1rem;
+  color: #c7aeff;
+  background: rgba(50, 20, 90, 0.4);
+  padding: 0.4rem 1rem;
+  border-radius: 2rem;
+  display: inline-block;
+  backdrop-filter: blur(2px);
+}
+
+#entropyValue {
+  font-weight: 700;
+  color: #e4caff;
+  font-size: 1.2rem;
+}
+
+/* lista de dicas */
+.tips ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.tips li {
+  background: rgba(70, 30, 120, 0.3);
+  padding: 0.5rem 1rem 0.5rem 2.2rem;
+  border-radius: 2rem;
+  border-left: 4px solid #9b6bff;
+  position: relative;
+}
+
+footer {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: #9b7ec0;
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(150, 100, 200, 0.2);
+  padding-top: 1.2rem;
+  letter-spacing: 0.5px;
+}
+
+/* responsivo */
+@media (max-width: 600px) {
+  .container {
+    padding: 1.2rem;
+  }
+  h1 {
+    font-size: 2.2rem;
+  }
+  .options {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+  .input-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  #length {
+    width: 100%;
+  }
+  .password-box {
+    flex-wrap: wrap;
+  }
+  #passwordOutput {
+    font-size: 1rem;
+    width: 100%;
+  }
+  #copyBtn {
+    width: 100%;
+    justify-content: center;
+    display: flex;
+  }
+}
