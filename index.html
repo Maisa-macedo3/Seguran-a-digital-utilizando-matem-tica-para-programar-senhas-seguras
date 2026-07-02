@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Segurança Digital · Matemática de Senhas</title>
+  <!-- CSS separado -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>🔐 Segurança Digital</h1>
+      <p class="subtitle">Matemática aplicada à criação de senhas seguras</p>
+    </header>
+
+    <main>
+      <!-- Seção explicativa -->
+      <section class="card theory">
+        <h2>🧮 A matemática das senhas</h2>
+        <p>
+          Uma senha forte é construída com <strong>entropia</strong> — medida em bits — que 
+          quantifica o quão imprevisível ela é. Quanto maior a entropia, mais difícil de quebrar.
+        </p>
+        <div class="formula">
+          <span class="math">E = log₂(C · L)</span>
+          <span class="math-desc">onde <strong>C</strong> = número de caracteres possíveis, <strong>L</strong> = comprimento da senha</span>
+        </div>
+        <p>
+          Por exemplo: uma senha com 8 caracteres usando letras minúsculas (26) tem 
+          <strong>~38 bits</strong> de entropia. Adicione maiúsculas, números e símbolos 
+          (total ~94 caracteres) e a entropia sobe para <strong>~52 bits</strong> com 8 caracteres.
+        </p>
+        <p>
+          ⚡ <strong>Regra de ouro:</strong> quanto mais longa e diversificada, melhor. 
+          Uma senha de 12 caracteres com 94 possíveis atinge <strong>~78 bits</strong> — 
+          ideal para contas importantes.
+        </p>
+      </section>
+
+      <!-- Gerador de senhas -->
+      <section class="card generator">
+        <h2>⚙️ Gerador de senhas seguras</h2>
+        <div class="input-group">
+          <label for="length">Comprimento da senha:</label>
+          <input type="number" id="length" value="14" min="6" max="32">
+          <span class="hint">(6 a 32 caracteres)</span>
+        </div>
+
+        <div class="options">
+          <label><input type="checkbox" id="useUpper" checked> Maiúsculas (A-Z)</label>
+          <label><input type="checkbox" id="useLower" checked> Minúsculas (a-z)</label>
+          <label><input type="checkbox" id="useNumbers" checked> Números (0-9)</label>
+          <label><input type="checkbox" id="useSymbols" checked> Símbolos (!@#$...)</label>
+        </div>
+
+        <button id="generateBtn">🔁 Gerar senha</button>
+
+        <div class="result">
+          <label for="passwordOutput">Senha gerada:</label>
+          <div class="password-box">
+            <input type="text" id="passwordOutput" readonly placeholder="Clique em gerar">
+            <button id="copyBtn" title="Copiar senha">📋</button>
+          </div>
+          <div class="entropy-box">
+            <span>Entropia estimada: </span>
+            <span id="entropyValue">—</span>
+            <span> bits</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dicas extras -->
+      <section class="card tips">
+        <h2>💡 Dicas práticas</h2>
+        <ul>
+          <li>🔹 Use senhas diferentes para cada serviço.</li>
+          <li>🔹 Prefira frases longas com substituições (ex: "C0m1d@#2026!").</li>
+          <li>🔹 Ative verificação em duas etapas sempre que possível.</li>
+          <li>🔹 Evite informações pessoais (datas, nomes, etc.).</li>
+          <li>🔹 Atualize senhas críticas a cada 6 meses.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>🔒 Segurança digital · 2026 · matemática e código</p>
+    </footer>
+  </div>
+
+  <!-- JavaScript separado -->
+  <script src="script.js"></script>
+</body>
+</html>
